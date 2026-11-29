@@ -11,7 +11,7 @@ from chord_finder_view import ChordFinderTool
 class GuitarApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
-        self.title("Guitar Studio")
+        self.title("guitarTools")
         screen_width = self.winfo_screenwidth()
         screen_height = self.winfo_screenheight()
         width = min(1280, max(820, int(screen_width * 0.90)))

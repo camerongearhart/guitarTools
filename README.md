@@ -1,4 +1,4 @@
-# Guitar Studio
+# guitarTools
 
 A dark-mode Python desktop app with tabbed guitar tools. The scale diagram supports note-by-note tuning changes, extended-range guitars, built-in and custom scales, and 1–24 frets. The chord analyzer names selected notes, while the chord finder searches for playable shapes. All diagrams fit the window without scrollbars.
 
