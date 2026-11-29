@@ -1,0 +1,43 @@
+{
+  "families": [
+    {
+      "name": "Major modes",
+      "kind": "modes",
+      "intervals": [0, 2, 4, 5, 7, 9, 11],
+      "modes": ["Ionian (major)", "Dorian", "Phrygian", "Lydian", "Mixolydian", "Aeolian (natural minor)", "Locrian"]
+    },
+    {
+      "name": "Harmonic minor modes",
+      "kind": "modes",
+      "intervals": [0, 2, 3, 5, 7, 8, 11],
+      "modes": ["Harmonic minor", "Locrian natural 6", "Ionian augmented", "Dorian sharp 4", "Phrygian dominant", "Lydian sharp 2", "Ultralocrian"]
+    },
+    {
+      "name": "Melodic minor modes",
+      "kind": "modes",
+      "intervals": [0, 2, 3, 5, 7, 9, 11],
+      "modes": ["Melodic minor", "Dorian flat 2", "Lydian augmented", "Lydian dominant", "Mixolydian flat 6", "Locrian natural 2", "Altered"]
+    },
+    {
+      "name": "Pentatonic and blues",
+      "kind": "scales",
+      "scales": [
+        {"name": "Major pentatonic", "intervals": [0, 2, 4, 7, 9], "degrees": ["1", "2", "3", "5", "6"]},
+        {"name": "Minor pentatonic", "intervals": [0, 3, 5, 7, 10], "degrees": ["1", "♭3", "4", "5", "♭7"]},
+        {"name": "Major blues", "intervals": [0, 2, 3, 4, 7, 9], "degrees": ["1", "2", "♭3", "3", "5", "6"]},
+        {"name": "Minor blues", "intervals": [0, 3, 5, 6, 7, 10], "degrees": ["1", "♭3", "4", "♭5", "5", "♭7"]},
+        {"name": "Minor hexatonic", "intervals": [0, 2, 3, 5, 7, 10], "degrees": ["1", "2", "♭3", "4", "5", "♭7"]}
+      ]
+    },
+    {
+      "name": "Symmetric and other",
+      "kind": "scales",
+      "scales": [
+        {"name": "Whole tone", "intervals": [0, 2, 4, 6, 8, 10], "degrees": ["1", "2", "3", "♯4", "♯5", "♭7"]},
+        {"name": "Diminished half-whole", "intervals": [0, 1, 3, 4, 6, 7, 9, 10], "degrees": ["1", "♭2", "♭3", "3", "♭5", "5", "6", "♭7"]},
+        {"name": "Diminished whole-half", "intervals": [0, 2, 3, 5, 6, 8, 9, 11], "degrees": ["1", "2", "♭3", "4", "♭5", "♭6", "6", "7"]},
+        {"name": "Double harmonic major", "intervals": [0, 1, 4, 5, 7, 8, 11], "degrees": ["1", "♭2", "3", "4", "5", "♭6", "7"]}
+      ]
+    }
+  ]
+}
